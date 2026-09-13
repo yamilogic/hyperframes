@@ -54,6 +54,8 @@ import math
 import sys
 from collections.abc import Iterable
 
+import utils.transport
+import utils.session
 # HLG OETF constants (Rec. 2100) — keep in sync with alphaBlit.ts
 HLG_A = 0.17883277
 HLG_B = 1 - 4 * HLG_A
